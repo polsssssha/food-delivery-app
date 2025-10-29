@@ -1,0 +1,51 @@
+# -------------------------
+# Исключаем: сборки и кэш
+# -------------------------
+
+# Android
+/app/build/
+.gradle/
+/local.properties
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+
+# IntelliJ IDEA / Android Studio
+.idea/
+*.iml
+out/
+build/
+*.iws
+*.swp
+*~
+.DS_Store
+
+# Gradle
+.gradle/
+build/
+
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Логи и временные файлы
+*.log
+logs/
+
+# Environment variables
+.env
+*.env.local
+
+# Docker
+.dockerignore
+*.dockerfile
+
+# Бинарные файлы, которые не нужно коммитить
+*.jar
+*.war
+*.class
